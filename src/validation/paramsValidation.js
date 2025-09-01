@@ -9,5 +9,5 @@ export const paramsValidationSchema = Joi.object({
   type: Joi.string()
     .valid(...CONTACT_TYPES)
     .optional(),
-  isFavorite: Joi.bool().optional(),
+  isFavourite: Joi.bool().optional(),
 });
