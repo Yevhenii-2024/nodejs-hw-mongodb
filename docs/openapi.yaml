@@ -13,7 +13,7 @@ tags:
     description: Auth operations.
 servers:
   - url: http://localhost:3000
-  - url: https://nodejs-hw-mongodb-6i1n.onrender.com
+  - url: https://nodejs-hw-mongodb-5-w1kw.onrender.com
 paths:
   /contacts:
     get:
