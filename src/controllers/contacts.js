@@ -6,7 +6,7 @@ import {
   deleteContact,
 } from '../services/contacts.js';
 import createHttpError from 'http-errors';
-import { buildContactFilters } from '../utils/buildContactFilters.js';
+import { buildContactFiters } from '../utils/buildContactFiters.js';
 
 export const getContactsController = async (req, res) => {
   const { page, perPage, sortBy, sortOrder } = req.validQuery;
@@ -16,7 +16,7 @@ export const getContactsController = async (req, res) => {
     perPage,
     sortBy,
     sortOrder,
-    buildContactFilters(req.validQuery),
+    buildContactFiters(req.validQuery),
     req.user._id,
   );
 
